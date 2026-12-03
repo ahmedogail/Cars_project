@@ -1,0 +1,22 @@
+.cars{ 
+opacity: 1;
+top: 182px;
+left: 649px;
+margin-top: 70px;
+}
+.car-phone {
+    background-image: url('/assets/images/forma/1.png'), url('/assets/images/forma/2.png');
+    background-repeat: no-repeat, no-repeat;
+  /*  background-size: 265px auto, 300px auto;
+      border-radius: 16px;
+  */
+    background-attachment: scroll; /* تم تصحيحها لتعمل بشكل صحيح */
+    background-position: 20px 101px, 0px 80px;
+   
+    padding: 10px;
+    margin-top: 30px;
+  /*  margin-left: 200px;*/
+    height: 550px;
+    width: 520px;
+    /* تم الاستغناء عن float: right واستبدالها بنظام الـ Flexbox في الـ HTML */
+}

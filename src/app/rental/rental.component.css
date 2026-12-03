@@ -1,0 +1,43 @@
+.cbutton{
+    background-color: #1572D31A;
+;
+    color: #1572D3;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.icon{
+    width: 112px;
+    height: 112px;
+    background-color: #1572D31A;
+    padding: 10px;
+    border-radius: 16px;
+    color: #1572D3;
+    font-size: 24px;
+    margin-right: 5px;
+}
+.card-title {
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0%;}
+/***** Section *****/  /***** End Section *****/
+.car-selver{
+  
+    background-image: url('/assets/images/carselver.png'),url('/assets/images/Vector.png');
+    background-repeat: no-repeat;
+    background-size: 500px;
+    background-attachment: relative;
+   /* background-position: buttom left,button left;*/
+   background-position: 0px 200px, 0px 100px;
+    border-radius: 16px;
+    padding: 10px;
+    margin-top: 20px;
+    height: 550px;
+}

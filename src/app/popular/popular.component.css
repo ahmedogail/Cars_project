@@ -1,0 +1,97 @@
+.selector-for-some-widget {
+  box-sizing: content-box;
+}
+
+.lasearch{
+  margin-left: 10%;
+  margin-right:0%;
+  padding: 0%;
+}
+.button{margin-right: 0%;
+}
+.btn{margin: 0%;}
+
+.popular{/*background: rgba(21, 114, 211, 0.1);*/
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+color: rgba(21, 114, 211, 1);
+text-decoration: bo;
+margin:auto;
+};
+.popular-p {
+   font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 104px;
+line-height: 150%;
+letter-spacing: 0%;
+color: rgba(21, 114, 211, 1);
+background:rgba(211, 21, 78, 0.1);
+
+
+}
+.deals{
+font-family: Poppins;
+font-weight: 600;
+font-style: Medium;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: 0%;
+color: rgba(21, 114, 211, 1);
+background:rgba(21, 114, 211, 0.1);
+width: 226;
+height: 42;
+opacity: 1;
+gap: 8px;
+border-radius: 8px;
+padding-top: 16px;
+padding-right: 32px;
+padding-bottom: 16px;
+padding-left: 32px;
+border: none;
+display: flex;
+  justify-content: center;   /* توسيط أفقي */
+  align-items: center; 
+}
+
+.Most{font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 38px;
+line-height: 130%;
+letter-spacing: 0%;
+margin-top: 30px;
+}
+
+.car-card {
+  transition: transform 0.2s ease, shadow 0.2s ease;
+  background-color: #fff;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.car-img {
+  height: 120px;
+  object-fit: contain;
+}
+
+.extra-small {
+  font-size: 0.75rem;
+}
+.custom-btn{
+  width: 200px;          /* يأخذ عرض الصفحة بالكامل */
+  height: 30px;         /* الارتفاع المطلوب بدقة */
+  padding: 0 12px;      /* مسافات داخلية يميناً ويساراً */
+  font-size: 14px;      /* حجم الخط */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* لتوسيط النص داخل الزر */
+}

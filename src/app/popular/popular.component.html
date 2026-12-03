@@ -1,0 +1,71 @@
+<div class="container products mt-5">
+  <div class="row">
+    <div class="col-12">
+       <form class="row g-3">
+  <div class="col-9  lasearch">
+    <label for="inputPassword2" class="visually-hidden">Password</label>
+    <input type="text" class="form-control" id="inputPassword2" placeholder="Search By Name">
+  </div>
+  <div class="col-auto button">
+  <button type="submit" class="btn btn-primary mb-3">searsh</button>
+  </div>
+</form>
+       </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-3  popular ">
+      <button type="button" class="btn btn-primary  deals" style="font-family: 'Poppins'; ">POPULAR RENTAL DEALS</button>
+    </div>
+ <p class="Most text-center mt-200">Most popular cars rental deals</p>
+  </div>
+  <div class="all-cars" >
+    <div class="row">
+
+<div class="container py-5">
+  <div class="row g-4">
+    <!-- استخدام products القادمة من الـ Component -->
+    <div class="col-12 col-md-6 col-lg-3" *ngFor="let car of products">
+
+      <div class="card car-card border-0 shadow-sm h-100 rounded-3 p-3">
+        
+        <!-- صورة السيارة -->
+        <div class="text-center mb-3">
+          <img [src]="car.image" class="img-fluid car-img" [alt]="car.car">
+        </div>
+
+        <!-- اسم الماركة والموديل القادم من الـ API -->
+        <h5 class="fw-bold mb-1">{{ car.car }} {{ car.car_model }}</h5>
+        
+        <!-- التقييم -->
+        <div class="text-warning small mb-3">
+          ★ {{ car.rating }} <span class="text-muted">({{ car.reviews }} reviews)</span>
+        </div>
+
+        <!-- المواصفات -->
+        <div class="row g-2 text-muted small mb-3">
+          <div class="col-6">👤 {{ car.passengers }} Passengers</div>
+          <div class="col-6">⚙️ {{ car.gear }}</div>
+          <div class="col-6">❄️ AC</div>
+          <div class="col-6">🚪 {{ car.doors }} Doors</div>
+        </div>
+
+        <hr class="my-2 text-muted">
+
+        <!-- السعر وزر الإيجار القادم من الـ API -->
+        <div class="d-flex align-items-center justify-content-between mt-auto pt-2">
+          <div>
+            <span class="text-muted extra-small d-block">Price</span>
+            <span class="fw-bold fs-5">{{ car.price }}</span>
+            <span class="text-muted small">/day</span>
+          </div>
+          <button class="btn btn-primary btn-sm px-3 rounded-2">Rent Now →</button>
+        </div>
+
+      </div>
+    </div>
+    <button type="button" class="btn btn-light mt-5 custom-btn mx-auto">Show all vehicles
+      <i class="fa-solid fa-arrow-right-long ms-4"></i>
+    </button>
+  </div>
+  
+</div>
